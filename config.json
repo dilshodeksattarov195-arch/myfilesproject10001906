@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartpetch",
+        "uuid": 11243494,
+        "checksum": "l8pmts"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
